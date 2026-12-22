@@ -7,15 +7,15 @@
 
 A small web product that answers one business question: **which customers are about to leave, why, and what should we do?**
 
-**Live demo:** the app runs on a free Render web service (link below once deployed). Free instances spin down after 15 minutes without traffic, so the first load can take about a minute; accounts, uploads and run history reset whenever it restarts.
+**Live demo:** Streamlit Community Cloud, free. It sleeps after a long idle period, so the first load can take a minute.
 
 **Screenshot walkthrough:** [mostafaabdo2003ai/retention-copilot-walkthrough](https://huggingface.co/spaces/mostafaabdo2003ai/retention-copilot-walkthrough) - screenshots of the same app on the sample data.
 
 ## What runs in the free demo
 
-This is the free-tier build deployed from this repo. Working: the gradient-boosting churn model (trained at build time on the bundled 3,150-customer sample), upload and column-mapping for any churn CSV, the risk dashboard, the Arabic assistant, the win-back agent campaign, and the Word report. Data is SQLite on the container's temporary disk, so everything resets when the service restarts.
+The live demo is a Streamlit build of the same engine (`streamlit_app.py` in this repo), hosted free on Streamlit Community Cloud. Working: the gradient-boosting churn model (trained at start-up on the bundled 3,150-customer sample), upload and column-mapping for any churn CSV, the risk dashboard, the Arabic assistant, the win-back agent campaign, and the Word report.
 
-Not installed here, to keep the image small and the build fast: PyTorch. That switches off the Arabic comment sentiment model and the satellite-image classifier (the "Feedback and sites" page says so when you try them), and the copywriter runs in template mode instead of drafting with a language model. The full build in the [GitHub repo](https://github.com/mostafaabdoelgohary2003AI/retention-copilot) has all of it.
+Not in the demo build, to keep it light and to fit a free host: sign-in and the saved run history (SQLite/Postgres), PyTorch (so the Arabic comment sentiment model and the satellite-image classifier are off), and the hosted-LLM copywriter (messages come from the checked template). All of it is in the full FastAPI app in the [main repo](https://github.com/mostafaabdoelgohary2003AI/retention-copilot), and the screenshots below are that build.
 
 User journey: landing page -> create account / sign in -> upload a customer CSV (or use the 3,150-customer sample) -> dashboard (risk levels, risk by tenure, main reasons, contact list with suggested actions) -> Arabic assistant -> downloadable Word report.
 
