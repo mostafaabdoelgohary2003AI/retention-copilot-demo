@@ -3,7 +3,7 @@
 
 # Retention Copilot
 
-> **Deployment copy.** This repo exists only to run the free-tier live demo: a slim Docker image without PyTorch. The project source, full AI modules and tests live in [mostafaabdoelgohary2003AI/retention-copilot](https://github.com/mostafaabdoelgohary2003AI/retention-copilot).
+> **Deployment copy.** This repo exists only to run the free live demo: a Streamlit build of the same engine, without PyTorch or the database layer. The project source, full AI modules and tests live in [mostafaabdoelgohary2003AI/retention-copilot](https://github.com/mostafaabdoelgohary2003AI/retention-copilot).
 
 A small web product that answers one business question: **which customers are about to leave, why, and what should we do?**
 
