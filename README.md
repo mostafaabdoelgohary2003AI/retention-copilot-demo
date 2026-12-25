@@ -1,3 +1,6 @@
+> **Live demo:** [mostafaabdo2003ai-retention-copilot-live.static.hf.space](https://mostafaabdo2003ai-retention-copilot-live.static.hf.space/)
+> Static build: the same Python app (scikit-learn, pandas, the Arabic assistant, the agents, the .docx report) runs in the visitor's browser through Pyodide. No server, no API key, no stored model weights.
+
 
 <p align="center"><img src="assets/logo.png" width="128" alt="retention-copilot logo"></p>
 
